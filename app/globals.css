@@ -1,0 +1,227 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-heading: var(--font-sans);
+  --font-sans: var(--font-sans);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+:root {
+  --background: oklch(0.980 0.004 120);
+  --foreground: oklch(0.182 0.006 249);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.182 0.006 249);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.182 0.006 249);
+
+  --primary: oklch(0.532 0.157 131.589);
+  --primary-foreground: oklch(1 0 0);
+
+  --secondary: oklch(0.950 0.009 120);
+  --secondary-foreground: oklch(0.205 0.006 249);
+
+  --muted: oklch(0.950 0.009 120);
+  --muted-foreground: oklch(0.500 0.015 250);
+
+  --accent: oklch(0.940 0.065 125);
+  --accent-foreground: oklch(0.380 0.110 130);
+
+  --destructive: oklch(0.577 0.245 27.325);
+
+  --border: oklch(0.910 0.012 120);
+  --input: oklch(0.910 0.012 120);
+  --ring: oklch(0.532 0.157 131.589);
+
+  --chart-1: oklch(0.532 0.157 131.589);
+  --chart-2: oklch(0.648 0.200 131.684);
+  --chart-3: oklch(0.627 0.194 149.214);
+  --chart-4: oklch(0.609 0.126 221.723);
+  --chart-5: oklch(0.666 0.179 58.318);
+
+  --radius: 0.75rem;
+
+  --sidebar: oklch(0.970 0.005 120);
+  --sidebar-foreground: oklch(0.182 0.006 249);
+  --sidebar-primary: oklch(0.532 0.157 131.589);
+  --sidebar-primary-foreground: oklch(1 0 0);
+  --sidebar-accent: oklch(0.940 0.065 125);
+  --sidebar-accent-foreground: oklch(0.380 0.110 130);
+  --sidebar-border: oklch(0.910 0.012 120);
+  --sidebar-ring: oklch(0.532 0.157 131.589);
+}
+
+.dark {
+  --background: oklch(0.182 0.006 249);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.232 0.008 230);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.232 0.008 230);
+  --popover-foreground: oklch(0.985 0 0);
+
+  --primary: oklch(0.919 0.253 129.5);
+  --primary-foreground: oklch(0.182 0.006 249);
+
+  --secondary: oklch(0.280 0.008 250);
+  --secondary-foreground: oklch(0.970 0 0);
+
+  --muted: oklch(0.280 0.008 250);
+  --muted-foreground: oklch(0.705 0.015 286);
+
+  --accent: oklch(0.310 0.045 125);
+  --accent-foreground: oklch(0.919 0.253 129.5);
+
+  --destructive: oklch(0.637 0.237 25.331);
+
+  --border: oklch(0.340 0.009 220);
+  --input: oklch(0.380 0.009 220);
+  --ring: oklch(0.919 0.253 129.5);
+
+  --chart-1: oklch(0.919 0.253 129.5);
+  --chart-2: oklch(0.768 0.233 130.85);
+  --chart-3: oklch(0.723 0.219 149.579);
+  --chart-4: oklch(0.715 0.143 215.221);
+  --chart-5: oklch(0.769 0.188 70.08);
+
+  --sidebar: oklch(0.195 0.006 249);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.919 0.253 129.5);
+  --sidebar-primary-foreground: oklch(0.182 0.006 249);
+  --sidebar-accent: oklch(0.280 0.035 125);
+  --sidebar-accent-foreground: oklch(0.919 0.253 129.5);
+  --sidebar-border: oklch(0.340 0.009 220);
+  --sidebar-ring: oklch(0.919 0.253 129.5);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  html {
+    @apply font-sans;
+  }
+}
+
+@keyframes vyqora-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes vyqora-logo-pop {
+  0% {
+    opacity: 0;
+    transform: scale(0.88);
+    filter: drop-shadow(0 0 0 transparent);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+    filter: drop-shadow(0 0 24px color-mix(in oklch, var(--primary) 38%, transparent));
+  }
+}
+
+@keyframes vyqora-lime-sweep {
+  0% {
+    transform: scaleX(0);
+    opacity: 0.2;
+  }
+  100% {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+}
+
+@keyframes vyqora-tagline-rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+    letter-spacing: 0.35em;
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    letter-spacing: 0.24em;
+  }
+}
+
+.vyqora-splash-bg {
+  animation: vyqora-fade-in 0.4s ease-out both;
+}
+
+.vyqora-splash-logo {
+  animation: vyqora-logo-pop 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.4s both;
+}
+
+.vyqora-splash-sweep {
+  transform-origin: center;
+  animation: vyqora-lime-sweep 0.5s ease-out 1s both;
+}
+
+.vyqora-splash-tagline {
+  animation: vyqora-tagline-rise 0.5s ease-out 1.5s both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vyqora-splash-bg,
+  .vyqora-splash-logo,
+  .vyqora-splash-sweep,
+  .vyqora-splash-tagline {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
